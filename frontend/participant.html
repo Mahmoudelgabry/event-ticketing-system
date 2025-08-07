@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Participant Dashboard</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Participant Dashboard</h1>
+
+    <!-- View Upcoming Events -->
+    <h2>Available Events</h2>
+    <div id="participantEventsList"></div>
+
+    <!-- Register Form -->
+    <h2>Register for an Event</h2>
+    <form id="registerForm">
+        <input type="number" id="eventId" placeholder="Event ID" required>
+        <input type="text" id="participantName" placeholder="Your Name" required>
+        <input type="email" id="participantEmail" placeholder="Your Email" required>
+        <button type="submit">Register</button>
+    </form>
+    <div id="messageBox"></div>
+    <script src="js/participant.js"></script>
+</body>
+</html>

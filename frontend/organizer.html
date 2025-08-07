@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Event Organizer</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Event Organizer Dashboard</h1>
+
+    <!-- Create New Event -->
+    <h2>Create Event</h2>
+    <form id="createEventForm">
+        <input type="text" id="title" placeholder="Event Title" required>
+        <textarea id="description" placeholder="Event Description"></textarea>
+        <input type="date" id="eventDate" required>
+        <input type="number" id="totalSeats" placeholder="Total Seats" required>
+        <button type="submit">Create Event</button>
+    </form>
+
+    <!-- View Events and Manage -->
+    <h2>Upcoming Events</h2>
+    <div id="eventsList"></div>
+
+    <script src="js/organizer.js"></script>
+</body>
+</html>
